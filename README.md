@@ -1,3 +1,5 @@
+> **This repository is archived.** The spread-spectrum fix, together with the boot-freeze fixes, documentation and technical report, now lives at **[aditya-gautam/rv730-panel-corruption-boot-freeze-fix](https://github.com/aditya-gautam/rv730-panel-corruption-boot-freeze-fix)**.
+
 # radeon-lvds-ssfix
 
 A Linux kernel module patch for the legacy `radeon` driver that disables
